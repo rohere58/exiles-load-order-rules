@@ -1,0 +1,33 @@
+name: Suggest a mod or a correction
+description: Suggest a mod to add, or report a wrong category or position.
+labels: [suggestion]
+body:
+  - type: input
+    id: workshop
+    attributes:
+      label: Steam Workshop link or ID
+      placeholder: https://steamcommunity.com/sharedfiles/filedetails/?id=1234567890
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested category
+      options:
+        - 1 - Framework & Tools
+        - 2 - Appearance
+        - 3 - Building
+        - 4 - Gameplay
+        - 5 - Interface
+        - 6 - Admin (loads last)
+    validations:
+      required: true
+  - type: input
+    id: after
+    attributes:
+      label: Must load directly after this mod (optional)
+      description: For add-ons such as translations, the Workshop ID of the original mod.
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why? Any conflicts you know of?

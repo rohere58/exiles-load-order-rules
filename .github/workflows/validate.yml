@@ -1,0 +1,24 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate the list
+        run: python scripts/validate.py
+      - name: Revision must increase when the data changes
+        if: github.event_name == 'pull_request'
+        run: |
+          git show origin/${{ github.base_ref }}:load-order-rules.json > /tmp/base.json || echo '{}' > /tmp/base.json
+          python scripts/validate.py --base /tmp/base.json

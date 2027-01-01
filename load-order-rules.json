@@ -1,0 +1,496 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "updated": "2027-01-01",
+  "mods": [
+    {
+      "id": "3862808783",
+      "name": "Exiles Load Order & Profiles",
+      "category": 1,
+      "aliases": [
+        "ce_loadorder",
+        "ce_loadorder_appearance"
+      ]
+    },
+    {
+      "id": "3741725671",
+      "name": "Ironlight-Settlements",
+      "category": 1,
+      "aliases": [
+        "ironlight-core"
+      ]
+    },
+    {
+      "id": "3722388367",
+      "name": "ModControlPanel (Enhanced)",
+      "category": 1,
+      "aliases": [
+        "modcontrolpanel"
+      ]
+    },
+    {
+      "id": "3721177576",
+      "name": "[Enhanced] Face It",
+      "category": 2,
+      "aliases": [
+        "faceit"
+      ]
+    },
+    {
+      "id": "3753757942",
+      "name": "[Enhanced] Female New Faces",
+      "category": 2,
+      "aliases": [
+        "femalenewfaces_enhanced"
+      ]
+    },
+    {
+      "id": "3836284033",
+      "name": "[Enhanced] Male New Faces",
+      "category": 2,
+      "aliases": [
+        "malenewfaces_enhanced"
+      ]
+    },
+    {
+      "id": "3766763946",
+      "name": "Agony's Attic: Enhanced",
+      "category": 2,
+      "aliases": [
+        "agonys-attic"
+      ]
+    },
+    {
+      "id": "3847680460",
+      "name": "Agony's Salon",
+      "category": 2,
+      "aliases": [
+        "agonys-hair"
+      ]
+    },
+    {
+      "id": "3769959072",
+      "name": "Agonys-Atelier",
+      "category": 2,
+      "aliases": [
+        "agonys-atelier"
+      ]
+    },
+    {
+      "id": "3775039607",
+      "name": "Akihabara Design Enhanced",
+      "category": 2,
+      "aliases": [
+        "akihabara_design"
+      ]
+    },
+    {
+      "id": "3721124998",
+      "name": "Aquilonian Females Enhanced",
+      "category": 2,
+      "aliases": [
+        "aquilonianfemales_ue5"
+      ]
+    },
+    {
+      "id": "3738419983",
+      "name": "Cookies Bits & Bobs Enhanced",
+      "category": 2,
+      "aliases": [
+        "cookies_bits_n_bobs"
+      ]
+    },
+    {
+      "id": "3722132350",
+      "name": "Cookies Skinnery Enhanced",
+      "category": 2,
+      "aliases": [
+        "cookie_skinnery"
+      ]
+    },
+    {
+      "id": "3742195754",
+      "name": "Cookies Wardrobe Enhanced",
+      "category": 2,
+      "aliases": [
+        "cookies_wardrobe"
+      ]
+    },
+    {
+      "id": "3781433448",
+      "name": "Crabby Accessories and Weapons [Enhanced]",
+      "category": 2,
+      "aliases": [
+        "pcaw"
+      ]
+    },
+    {
+      "id": "3781456996",
+      "name": "Crabby Fashion [Enhanced]",
+      "category": 2,
+      "aliases": [
+        "cfe"
+      ]
+    },
+    {
+      "id": "3767149924",
+      "name": "CrimsonBotique",
+      "category": 2,
+      "aliases": [
+        "crimsonbotique"
+      ]
+    },
+    {
+      "id": "3769741432",
+      "name": "CrimsonBotique Vol2",
+      "category": 2,
+      "aliases": [
+        "crimsonaccessories"
+      ]
+    },
+    {
+      "id": "3793414116",
+      "name": "Evils Enhanced Emporium",
+      "category": 2,
+      "aliases": [
+        "evilsee"
+      ]
+    },
+    {
+      "id": "3721793473",
+      "name": "Flair & Shalia Syndicate ~ Enhanced ~",
+      "category": 2,
+      "aliases": [
+        "flair_enhanced"
+      ]
+    },
+    {
+      "id": "3742408955",
+      "name": "GrimProductions Enhanced",
+      "category": 2,
+      "aliases": [
+        "grimproductions_enhanced"
+      ]
+    },
+    {
+      "id": "3731128190",
+      "name": "Hair We Go",
+      "category": 2,
+      "aliases": [
+        "deahair"
+      ]
+    },
+    {
+      "id": "3731474693",
+      "name": "High Heels System",
+      "category": 2,
+      "aliases": [
+        "highheels"
+      ]
+    },
+    {
+      "id": "3726938483",
+      "name": "Immersive Armors Enhanced",
+      "category": 2,
+      "aliases": [
+        "immersivearmorsenhanced"
+      ]
+    },
+    {
+      "id": "3730553942",
+      "name": "Needlefull Things [Enhanced]",
+      "category": 2,
+      "aliases": [
+        "needlefull_things"
+      ]
+    },
+    {
+      "id": "3734199233",
+      "name": "Ostavar: Salon",
+      "category": 2,
+      "aliases": [
+        "ostavarsalon"
+      ]
+    },
+    {
+      "id": "3724540700",
+      "name": "Beyond Decor [Enhanced]",
+      "category": 3,
+      "aliases": [
+        "beyond_decor"
+      ]
+    },
+    {
+      "id": "3729154757",
+      "name": "Beyond Decor: Rustic Edition [Enhanced]",
+      "category": 3,
+      "aliases": [
+        "beyond_decor_ii"
+      ]
+    },
+    {
+      "id": "3831022879",
+      "name": "Building Grid and Snapping",
+      "category": 3,
+      "aliases": [
+        "conangridsnap"
+      ]
+    },
+    {
+      "id": "3719533578",
+      "name": "Caelum Decorations",
+      "category": 3,
+      "aliases": [
+        "nordic_decorations"
+      ]
+    },
+    {
+      "id": "3719992510",
+      "name": "Caelum Decorations 2",
+      "category": 3,
+      "aliases": [
+        "crucialdecorations2"
+      ]
+    },
+    {
+      "id": "3755091710",
+      "name": "Less Building Placement Restrictions (Enhanced)",
+      "category": 3,
+      "aliases": [
+        "no_building_placement_restrictions"
+      ]
+    },
+    {
+      "id": "3750905655",
+      "name": "Mallicias Storage - Enhanced",
+      "category": 3,
+      "aliases": [
+        "malliciasstorage"
+      ]
+    },
+    {
+      "id": "3723048378",
+      "name": "Wicked Webs of Zamora UE5",
+      "category": 3,
+      "aliases": [
+        "wickedwebsofzamora"
+      ]
+    },
+    {
+      "id": "3861990263",
+      "name": "Auto Loot",
+      "category": 4,
+      "aliases": [
+        "auto loot",
+        "autoloot"
+      ]
+    },
+    {
+      "id": "3720452046",
+      "name": "Automatic Fish Trap",
+      "category": 4,
+      "aliases": [
+        "automatic_fish_trap_enhanced"
+      ]
+    },
+    {
+      "id": "3731681816",
+      "name": "Devious Desires Enhanced",
+      "category": 4,
+      "aliases": [
+        "devious_desires"
+      ]
+    },
+    {
+      "id": "3741684658",
+      "name": "Emberlight Enhanced",
+      "category": 4,
+      "aliases": [
+        "emberlight"
+      ]
+    },
+    {
+      "id": "3721151274",
+      "name": "ExilesExtreme",
+      "category": 4,
+      "aliases": [
+        "exilesextreme"
+      ]
+    },
+    {
+      "id": "3851457673",
+      "name": "FollowersCanSwim",
+      "category": 4,
+      "aliases": [
+        "followerscanswim"
+      ]
+    },
+    {
+      "id": "3758661389",
+      "name": "Improved Thralls & QoL",
+      "category": 4,
+      "aliases": [
+        "improvedthrallsandqol"
+      ]
+    },
+    {
+      "id": "3854065714",
+      "name": "Improved Thralls & QoL – German Add-on",
+      "category": 4,
+      "aliases": [
+        "improvedthralls_privateprobe",
+        "improvedthrallsandqol_de"
+      ],
+      "after": "3758661389"
+    },
+    {
+      "id": "3718637195",
+      "name": "Isle of Siptah Maproom System",
+      "category": 4,
+      "aliases": [
+        "siptah_maproom"
+      ]
+    },
+    {
+      "id": "3818844560",
+      "name": "Undress_Zone",
+      "category": 4,
+      "aliases": [
+        "undress_zone"
+      ]
+    },
+    {
+      "id": "3809527607",
+      "name": "VAM 2.0 – Valkyrian Arsenal & More",
+      "category": 4,
+      "aliases": [
+        "valkyrian_lands"
+      ]
+    },
+    {
+      "id": "3813660690",
+      "name": "Waystones Enhanced",
+      "category": 4,
+      "aliases": [
+        "waystonesenhanced"
+      ]
+    },
+    {
+      "id": "3732121204",
+      "name": "Glass Constructions and more... Enhanced",
+      "category": 5,
+      "aliases": [
+        "gcam"
+      ]
+    },
+    {
+      "id": "3718614759",
+      "name": "Inventory Compactor",
+      "category": 5,
+      "aliases": [
+        "inventory_compactor"
+      ]
+    },
+    {
+      "id": "3855646718",
+      "name": "My Tribe",
+      "category": 5,
+      "aliases": [
+        "my_tribe"
+      ]
+    },
+    {
+      "id": "3862061011",
+      "name": "My Tribe - German Add-on",
+      "category": 5,
+      "aliases": [
+        "mytribe_de"
+      ],
+      "after": "3855646718"
+    },
+    {
+      "id": "3719513784",
+      "name": "Simple Minimap",
+      "category": 5,
+      "aliases": [
+        "simple_minimap"
+      ]
+    },
+    {
+      "id": "3719546290",
+      "name": "Simple Modlist",
+      "category": 5,
+      "aliases": [
+        "simplemodlist"
+      ]
+    },
+    {
+      "id": "3719621216",
+      "name": "Twin-Bar",
+      "category": 5,
+      "aliases": [
+        "twinbar"
+      ]
+    },
+    {
+      "id": "3819624526",
+      "name": "Anuna's Server Toolkit (Alpha)",
+      "category": 6,
+      "aliases": [
+        "anunas_playground_server_mod"
+      ],
+      "after": "3729640272"
+    },
+    {
+      "id": "3729640272",
+      "name": "Tot ! Enhanced Admin",
+      "category": 6,
+      "aliases": [
+        "totadmin"
+      ]
+    },
+    {
+      "id": "3728208565",
+      "name": "Tot ! Enhanced Chat",
+      "category": 6,
+      "aliases": [
+        "totchat"
+      ]
+    },
+    {
+      "id": "3721096154",
+      "name": "Tot ! Enhanced Custom",
+      "category": 6,
+      "aliases": [
+        "totcustom"
+      ]
+    },
+    {
+      "id": "3721090132",
+      "name": "Tot ! Enhanced Sudo",
+      "category": 6,
+      "aliases": [
+        "modadmin"
+      ]
+    }
+  ],
+  "rules": {
+    "first": "3862808783",
+    "last": "3721096154",
+    "tail_block": {
+      "first": [
+        "3721090132"
+      ],
+      "keep_order": [
+        "3728208565",
+        "3729640272"
+      ],
+      "follow": {
+        "3819624526": "3729640272"
+      },
+      "last": [
+        "3721096154"
+      ]
+    }
+  }
+}
