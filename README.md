@@ -4,7 +4,7 @@ Community-maintained list of mods for **Conan Exiles Enhanced** and the order th
 
 The mod's **Sort Mods** button groups active mods into categories and keeps add-ons directly behind their originals. Mods that are not in this list stay where they are (category *Uncategorized*). The more mods the list knows, the better the sorting works, so additions and corrections are very welcome.
 
-> **Status:** schema 1 / revision 1. The mod currently ships a built-in copy of this list. Loading a newer version from this repository through an "update mod list" button is planned for a later mod release. Until then this repository is where the list is maintained.
+> **Status:** schema 1. Since mod version 1.11.1 the **Update Mod List** button in the Mods menu downloads `load-order-rules.json` from this repository (the game asks once for permission to connect to `raw.githubusercontent.com`). The list is validated, used right away and kept for the next start. A newer list that ships with the mod wins over a downloaded one. Changes merged here therefore reach players without a Steam update.
 
 ## The file
 
