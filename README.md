@@ -16,7 +16,7 @@ The mod's **Sort Mods** button groups active mods into categories and keeps add-
 | `mods[]` | One entry per mod: Workshop `id`, display `name`, `category` (1-6), optional `aliases` and `after`. |
 | `rules.first` | Mod that is placed first (Exiles Load Order & Profiles itself). |
 | `rules.last` | Mod that must be the very last one (Tot! Enhanced Custom). |
-| `rules.tail_block` | The Tot! block at the end of the list (Sudo first, Chat and Admin in their current order, Anuna's Toolkit directly after Admin, Custom last). |
+| `rules.tail_block` | The Tot! block at the end of the list (Sudo first, Chat and Admin in their current order, followers such as Roleplay Redux directly after Admin, Custom last). |
 
 ### Categories
 
