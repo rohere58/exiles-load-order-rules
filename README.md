@@ -16,7 +16,7 @@ The mod's **Sort Mods** button groups active mods into categories and keeps add-
 | `mods[]` | One entry per mod: Workshop `id`, display `name`, `category` (1-6), optional `aliases` and `after`. |
 | `rules.first` | Mod that is placed first (Exiles Load Order & Profiles itself). |
 | `rules.last` | Mod that must be the very last one (Tot! Enhanced Custom). |
-| `rules.tail_block` | The Tot! block at the end of the list (Sudo first, Chat and Admin in their current order, followers such as Roleplay Redux directly after Admin, Custom last). |
+| `rules.tail_block` | The Tot! block at the end of the list (Sudo first, Chat and Admin in their current order, followers such as Roleplay Redux directly after Admin, Custom last). Mods listed after Custom in `tail_block.last` (for example body mods such as Grims Wonderbody, which Tot! Body would otherwise overwrite) come after the whole Tot! block, at the very end. |
 
 ### Categories
 
