@@ -192,11 +192,6 @@
       "category": 2
     },
     {
-      "id": "3796377816",
-      "name": "Fixed Broken Breast Physics - ENHANCED",
-      "category": 2
-    },
-    {
       "id": "3721793473",
       "name": "Flair & Shalia Syndicate ~ Enhanced ~",
       "category": 2,
@@ -211,11 +206,6 @@
       "aliases": [
         "grimproductions_enhanced"
       ]
-    },
-    {
-      "id": "3729384808",
-      "name": "Grims Wonderbody Reupload Enhanced",
-      "category": 2
     },
     {
       "id": "3731128190",
@@ -894,6 +884,16 @@
       ]
     },
     {
+      "id": "3796377816",
+      "name": "Fixed Broken Breast Physics - ENHANCED",
+      "category": 6
+    },
+    {
+      "id": "3729384808",
+      "name": "Grims Wonderbody Reupload Enhanced",
+      "category": 6
+    },
+    {
       "id": "3729640272",
       "name": "Tot ! Enhanced Admin",
       "category": 6,
@@ -947,7 +947,9 @@
         "3778881456": "3729640272"
       },
       "last": [
-        "3721096154"
+        "3721096154",
+        "3729384808",
+        "3796377816"
       ]
     }
   }
