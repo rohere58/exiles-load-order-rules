@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 3,
-  "updated": "2027-01-01",
+  "revision": 4,
+  "updated": "2027-01-02",
   "mods": [
     {
       "id": "3862808783",
@@ -680,6 +680,14 @@
       "id": "3725469752",
       "name": "Level 300 - Enhanced",
       "category": 4
+    },
+    {
+      "id": "3868624174",
+      "name": "Packrat Helper Redone",
+      "category": 4,
+      "aliases": [
+        "ce_packrat"
+      ]
     },
     {
       "id": "864199675",
